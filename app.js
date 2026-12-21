@@ -1,8 +1,8 @@
 
 "use strict";
 // SUPABASE CONNECTION
-const SUPABASE_URL = "PASTE_PROJECT_URL_HERE";
-const SUPABASE_PUBLISHABLE_KEY = "PASTE_PUBLISHABLE_KEY_HERE";
+const SUPABASE_URL = "https://coxqsrlhdbpvqofebjnr.supabase.co/rest/v1/";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_1IjzWzJmLVS-RRZ3Ky8RUg_AxWnDScp";
 
 const supabaseClient = window.supabase.createClient(
   SUPABASE_URL,
