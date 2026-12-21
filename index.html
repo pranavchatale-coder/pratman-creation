@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090c">
+  <meta name="description" content="PRATMAN CREATION — streetwear made for self-expression.">
+  <title>PRATMAN CREATION — Wear Your Identity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">NEW ENERGY. NEW DROP. <span>EXPLORE THE COLLECTION</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="PRATMAN CREATION home">PRATMAN<span>CREATION</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#random">RANDOM</a>
+      <a href="#shop">SHOP</a>
+      <a href="#special">PRATMAN'S SPECIAL</a>
+      <a href="#search">SEARCH</a>
+      <a href="#orders">MY ORDERS</a>
+      <a href="#account">MY ACCOUNT</a>
+    </nav>
+    <a class="cart-link" href="#cart">BAG <span id="cartCount">0</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="random">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="blue-dot"></span> THE EVERYDAY UNIFORM, REDEFINED</p>
+        <h1>NOT MADE<br>TO <em>BLEND IN.</em></h1>
+        <p class="hero-description">Streetwear for the ones who make their own lane. Express yourself. Create your style.</p>
+        <a class="button button-primary" href="#shop">SHOP THE COLLECTION <span>↗</span></a>
+        <div class="hero-note">DESIGNED FOR YOUR EVERYDAY.</div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Abstract dark streetwear editorial artwork">
+        <div class="art-orbit"></div><div class="art-word">CREATE<br>YOUR<br>OWN.</div>
+        <div class="art-tag">PC / 001<br>INDIA</div>
+      </div>
+      <div class="hero-index">01 — 06</div>
+    </section>
+
+    <section class="ticker" aria-label="Brand message"><span>WEAR YOUR IDENTITY</span><b>✳</b><span>CREATE YOUR STYLE</span><b>✳</b><span>NO RULES. YOUR LANE.</span></section>
+
+    <section class="section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE FIRST EDIT</p><h2>FIND YOUR <em>FIT.</em></h2></div>
+        <a class="text-link" href="#search">VIEW ALL PRODUCTS ↗</a>
+      </div>
+      <div class="category-row">
+        <button class="chip active" data-filter="all">ALL</button>
+        <button class="chip" data-filter="men">MEN</button>
+        <button class="chip" data-filter="women">WOMEN</button>
+        <button class="chip" data-filter="oversized">OVERSIZED</button>
+        <button class="chip" data-filter="tees">T-SHIRTS</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card"><div class="product-art art-one"><span>PC / 001</span><strong>OWN<br>YOUR<br>LANE.</strong></div><div class="product-info"><div><h3>Own Your Lane Tee</h3><p>Oversized / Black</p></div><b>₹699</b></div></article>
+        <article class="product-card"><div class="product-art art-two"><span>PC / 002</span><strong>LESS<br>NOISE.</strong></div><div class="product-info"><div><h3>Less Noise Tee</h3><p>Relaxed / White</p></div><b>₹649</b></div></article>
+        <article class="product-card"><div class="product-art art-three"><span>PC / 003</span><strong>MAKE<br>IT YOURS.</strong></div><div class="product-info"><div><h3>Make It Yours Tee</h3><p>Oversized / Charcoal</p></div><b>₹749</b></div></article>
+      </div>
+      <p class="small-note" id="productStatus">Sample products shown — connect the backend to manage real inventory.</p>
+    </section>
+
+    <section class="special" id="special">
+      <div><p class="eyebrow">LIMITED EXPRESSION</p><h2>NOT EVERY DROP<br>IS FOR <em>EVERYONE.</em></h2><p>PRATMAN'S SPECIAL is where limited ideas get their moment.</p><a class="button button-outline" href="#shop">DISCOVER THE DROP ↗</a></div>
+      <div class="special-mark">P<span>C</span></div>
+    </section>
+
+    <section class="section split-section" id="search">
+      <div><p class="eyebrow">FIND YOUR NEXT FAVOURITE</p><h2>SEARCH<br>YOUR <em>STYLE.</em></h2></div>
+      <form class="search-form" id="searchForm"><label for="searchInput">WHAT ARE YOU LOOKING FOR?</label><div><input id="searchInput" type="search" placeholder="Try oversized tee..." autocomplete="off"><button type="submit" aria-label="Search">↗</button></div><p id="searchMessage" class="small-note">Search products by name or category.</p></form>
+    </section>
+
+    <section class="order-account" id="orders">
+      <div><p class="eyebrow">YOUR PURCHASES</p><h2>MY <em>ORDERS.</em></h2><p>Order tracking and returns will be available after customer accounts and checkout are connected.</p><a class="text-link" href="#account">ACCOUNT ACCESS ↗</a></div>
+      <div id="account"><p class="eyebrow">YOUR SPACE</p><h2>MY <em>ACCOUNT.</em></h2><p>Sign-in and profile management are being prepared for the secure backend stage.</p><button class="button button-outline" id="accountInfo">ACCOUNT COMING SOON</button></div>
+    </section>
+
+    <section class="cart-section" id="cart"><div><p class="eyebrow">YOUR SELECTION</p><h2>THE <em>BAG.</em></h2></div><p id="cartMessage">Your bag is empty.</p><p class="small-note">Checkout is disabled until secure payments and order processing are configured.</p></section>
+
+    <section class="about"><p class="eyebrow">MORE THAN WHAT YOU WEAR</p><h2>WEAR YOUR IDENTITY.<br><em>CREATE YOUR STYLE.</em></h2><p>PRATMAN CREATION is built around self-expression: everyday streetwear, considered comfort and designs that let your personality speak.</p></section>
+  </main>
+
+  <footer><a class="brand" href="#">PRATMAN<span>CREATION</span></a><p>BUILT FOR YOUR OWN LANE.</p><small>© <span id="year"></span> PRATMAN CREATION. ALL RIGHTS RESERVED.</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
