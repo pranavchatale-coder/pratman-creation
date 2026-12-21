@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="PRATMAN STUDIOS — Wear your identity. Create your style.">
+  <title>PRATMAN STUDIOS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#" class="brand" data-target="home">
+      PRATMAN <span>STUDIOS</span>
+    </a>
+  </header>
+
+  <main>
+
+    <section class="page-view active" id="home" data-view="home">
+
+      <section class="hero">
+        <p class="eyebrow">THE NEW STREETWEAR GENERATION</p>
+        <h1>WEAR YOUR<br>IDENTITY.</h1>
+        <p class="hero-subtitle">Create your style. Own your lane.</p>
+        <a href="#shop" class="primary-button">EXPLORE COLLECTION</a>
+      </section>
+
+      <div class="ticker">
+        <span>PRATMAN STUDIOS ✦ YOUR STYLE YOUR RULES ✦ PRATMAN STUDIOS ✦</span>
+      </div>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FIND YOUR STYLE</p>
+            <h2>THE COLLECTION</h2>
+          </div>
+          <span class="section-count">01 / 04</span>
+        </div>
+
+        <form class="search-form" id="search-form">
+          <input type="search" id="search-input" placeholder="Search products..." aria-label="Search products">
+          <button type="submit">SEARCH</button>
+        </form>
+
+        <div class="category-row" id="category-filters">
+          <button class="category-button active" data-category="All">ALL</button>
+          <button class="category-button" data-category="T-Shirts">T-SHIRTS</button>
+          <button class="category-button" data-category="Hoodies">HOODIES</button>
+          <button class="category-button" data-category="Accessories">ACCESSORIES</button>
+        </div>
+
+        <div class="product-grid" id="product-grid"></div>
+        <p class="empty-message" id="empty-message" hidden>No products found.</p>
+      </section>
+
+      <section class="about-section">
+        <p class="eyebrow">MORE THAN CLOTHING</p>
+        <h2>YOUR STYLE.<br>YOUR IDENTITY.</h2>
+        <p>We believe style is personal. Express yourself, stay original and create your own lane.</p>
+      </section>
+
+    </section>
+
+    <section class="page-view" id="random" data-view="random">
+      <div class="page-heading">
+        <p class="eyebrow">NO RULES. JUST STYLE.</p>
+        <h1>RANDOM<br>DROP.</h1>
+        <p>Discover something unexpected.</p>
+        <button class="primary-button" id="random-button">SURPRISE ME</button>
+        <div id="random-result" class="random-result"></div>
+      </div>
+    </section>
+
+    <section class="page-view" id="special" data-view="special">
+      <div class="page-heading">
+        <p class="eyebrow">LIMITED SELECTION</p>
+        <h1>SPECIAL<br>DROPS.</h1>
+        <p>Selected pieces from PRATMAN STUDIOS.</p>
+      </div>
+      <div class="product-grid" id="special-grid"></div>
+    </section>
+
+    <section class="page-view" id="bag" data-view="bag">
+      <div class="page-heading">
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h1>YOUR BAG.</h1>
+      </div>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <span>SUBTOTAL</span>
+        <strong id="cart-total">₹0</strong>
+      </div>
+      <button class="primary-button" id="checkout-button">CONTINUE</button>
+      <p class="small-note">Demo storefront. Online checkout is not active yet.</p>
+    </section>
+
+    <section class="page-view" id="orders" data-view="orders">
+      <div class="page-heading">
+        <p class="eyebrow">YOUR PURCHASES</p>
+        <h1>ORDERS.</h1>
+        <p>Your order history will appear here when ordering is available.</p>
+      </div>
+    </section>
+
+    <section class="page-view" id="account" data-view="account">
+      <div class="page-heading">
+        <p class="eyebrow">WELCOME TO THE COMMUNITY</p>
+        <h1>YOUR<br>ACCOUNT.</h1>
+        <p>Account features are coming soon.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="bottom-item active" data-target="home">
+      <span>⌂</span><small>HOME</small>
+    </button>
+    <button class="bottom-item" data-target="random">
+      <span>✳</span><small>RANDOM</small>
+    </button>
+    <button class="bottom-item" data-target="special">
+      <span>✦</span><small>SPECIAL</small>
+    </button>
+    <button class="bottom-item" data-target="orders">
+      <span>▤</span><small>ORDERS</small>
+    </button>
+    <button class="bottom-item" data-target="account">
+      <span>○</span><small>ACCOUNT</small>
+    </button>
+  </nav>
+
+  <footer class="site-footer">
+    <a href="#" class="footer-brand">PRATMAN STUDIOS</a>
+    <p>WEAR YOUR IDENTITY. CREATE YOUR STYLE.</p>
+    <small>© <span id="year"></span> PRATMAN STUDIOS</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
