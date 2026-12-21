@@ -1,0 +1,189 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090c">
+  <meta name="description" content="PRATMAN CREATION — streetwear made for self-expression.">
+  <title>PRATMAN CREATION — Wear Your Identity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="announcement">NEW ENERGY. NEW DROP. <span>EXPLORE THE COLLECTION</span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#" data-target="home">PRATMAN<span>CREATION</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <nav id="mainNav">
+      <a href="#" data-target="home">HOME</a>
+      <a href="#" data-target="random">RANDOM</a>
+      <a href="#" data-target="special">SPECIAL</a>
+      <a href="#search" id="searchLink">SEARCH</a>
+    </nav>
+
+    <a class="cart-link" href="#cart">BAG <span id="cartCount">0</span></a>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <div class="page-view active" data-view="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="blue-dot"></span> THE EVERYDAY UNIFORM, REDEFINED</p>
+          <h1>NOT MADE<br>TO <em>BLEND IN.</em></h1>
+          <p class="hero-description">Streetwear for the ones who make their own lane. Express yourself. Create your style.</p>
+          <button class="button button-primary" data-target="shop">SHOP THE COLLECTION ↗</button>
+          <div class="hero-note">DESIGNED FOR YOUR EVERYDAY.</div>
+        </div>
+
+        <div class="hero-art">
+          <div class="art-orbit"></div>
+          <div class="art-word">CREATE<br>YOUR<br>OWN.</div>
+          <div class="art-tag">PC / 001<br>INDIA</div>
+        </div>
+      </section>
+
+      <section class="ticker">
+        <span>WEAR YOUR IDENTITY</span><b>✳</b>
+        <span>CREATE YOUR STYLE</span><b>✳</b>
+        <span>NO RULES. YOUR LANE.</span>
+      </section>
+
+      <section class="section" id="shop">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE FIRST EDIT</p><h2>FIND YOUR <em>FIT.</em></h2></div>
+        </div>
+
+        <div class="category-row">
+          <button class="chip active" data-filter="all">ALL</button>
+          <button class="chip" data-filter="men">MEN</button>
+          <button class="chip" data-filter="women">WOMEN</button>
+          <button class="chip" data-filter="oversized">OVERSIZED</button>
+          <button class="chip" data-filter="tees">T-SHIRTS</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card">
+            <div class="product-art art-one"><span>PC / 001</span><strong>OWN<br>YOUR<br>LANE.</strong></div>
+            <div class="product-info"><div><h3>Own Your Lane Tee</h3><p>Oversized / Black</p></div><b>₹699</b></div>
+          </article>
+          <article class="product-card">
+            <div class="product-art art-two"><span>PC / 002</span><strong>LESS<br>NOISE.</strong></div>
+            <div class="product-info"><div><h3>Less Noise Tee</h3><p>Relaxed / White</p></div><b>₹649</b></div>
+          </article>
+          <article class="product-card">
+            <div class="product-art art-three"><span>PC / 003</span><strong>MAKE<br>IT YOURS.</strong></div>
+            <div class="product-info"><div><h3>Make It Yours Tee</h3><p>Oversized / Charcoal</p></div><b>₹749</b></div>
+          </article>
+        </div>
+
+        <p class="small-note" id="productStatus">Sample products shown — connect the backend to manage real inventory.</p>
+      </section>
+
+      <section class="cart-section" id="cart">
+        <div><p class="eyebrow">YOUR SELECTION</p><h2>THE <em>BAG.</em></h2></div>
+        <p id="cartMessage">Your bag is empty.</p>
+        <p class="small-note">Checkout is disabled until secure payments and order processing are configured.</p>
+      </section>
+    </div>
+
+    <!-- RANDOM -->
+    <div class="page-view" data-view="random">
+      <section class="section">
+        <p class="eyebrow">DISCOVER SOMETHING DIFFERENT</p>
+        <h2>THE <em>RANDOM</em> EDIT.</h2>
+        <p class="hero-description">Unexpected styles. Fresh discoveries. Find something that feels like you.</p>
+        <button class="button button-primary" id="randomButton">SURPRISE ME ↗</button>
+        <div id="randomResult" class="random-result">Your next discovery is waiting.</div>
+      </section>
+    </div>
+
+    <!-- SPECIAL -->
+    <div class="page-view" data-view="special">
+      <section class="special">
+        <div>
+          <p class="eyebrow">LIMITED EXPRESSION</p>
+          <h2>NOT EVERY DROP<br>IS FOR <em>EVERYONE.</em></h2>
+          <p>PRATMAN'S SPECIAL is where limited ideas get their moment.</p>
+          <button class="button button-outline" data-target="home">EXPLORE THE SHOP ↗</button>
+        </div>
+        <div class="special-mark">P<span>C</span></div>
+      </section>
+    </div>
+
+    <!-- SEARCH -->
+    <section class="section split-section" id="search">
+      <div><p class="eyebrow">FIND YOUR NEXT FAVOURITE</p><h2>SEARCH<br>YOUR <em>STYLE.</em></h2></div>
+      <form class="search-form" id="searchForm">
+        <label for="searchInput">WHAT ARE YOU LOOKING FOR?</label>
+        <div>
+          <input id="searchInput" type="search" placeholder="Try oversized tee..." autocomplete="off">
+          <button type="submit" aria-label="Search">↗</button>
+        </div>
+        <p id="searchMessage" class="small-note">Search products by name or category.</p>
+      </form>
+    </section>
+
+    <!-- ORDERS -->
+    <div class="page-view" data-view="orders">
+      <section class="section">
+        <p class="eyebrow">YOUR PURCHASES</p>
+        <h2>MY <em>ORDERS.</em></h2>
+        <p class="hero-description">Your order history and tracking will appear here after secure customer accounts and checkout are connected.</p>
+      </section>
+    </div>
+
+    <!-- ACCOUNT -->
+    <div class="page-view" data-view="account">
+      <section class="section">
+        <p class="eyebrow">YOUR SPACE</p>
+        <h2>MY <em>ACCOUNT.</em></h2>
+        <p class="hero-description">Your profile, wishlist and settings will be available here after secure account features are built.</p>
+        <button class="button button-outline" id="accountInfo">ACCOUNT COMING SOON</button>
+      </section>
+    </div>
+
+    <section class="about">
+      <p class="eyebrow">MORE THAN WHAT YOU WEAR</p>
+      <h2>WEAR YOUR IDENTITY.<br><em>CREATE YOUR STYLE.</em></h2>
+      <p>PRATMAN CREATION is built around self-expression: everyday streetwear, considered comfort and designs that let your personality speak.</p>
+    </section>
+
+  </main>
+
+  <!-- FIXED BOTTOM NAVIGATION -->
+  <nav class="bottom-nav" aria-label="Main sections">
+    <button class="bottom-item active" data-target="home">
+      <span>⌂</span><small>Home</small>
+    </button>
+    <button class="bottom-item" data-target="random">
+      <span>✳</span><small>Random</small>
+    </button>
+    <button class="bottom-item" data-target="special">
+      <span>★</span><small>Special</small>
+    </button>
+    <button class="bottom-item" data-target="orders">
+      <span>▣</span><small>Orders</small>
+    </button>
+    <button class="bottom-item" data-target="account">
+      <span>♙</span><small>Account</small>
+    </button>
+  </nav>
+
+  <footer>
+    <a class="brand" href="#" data-target="home">PRATMAN<span>CREATION</span></a>
+    <p>BUILT FOR YOUR OWN LANE.</p>
+    <small>© <span id="year"></span> PRATMAN CREATION. ALL RIGHTS RESERVED.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
